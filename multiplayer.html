@@ -5,7 +5,7 @@
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import {getAuth,signInAnonymously} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 import {getDatabase,ref,set,update as dbUpdate,onValue,onDisconnect,runTransaction,serverTimestamp,get} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js';
-const config = {"apiKey":"AIzaSyDgXIGO9sjmv_KiEqX-aoz4Qg1Mor7uhyA","authDomain":"noyes-racing.firebaseapp.com","databaseURL":"https://noyes-racing-default-rtdb.firebaseio.com/","projectId":"noyes-racing","appId":"1:477021695304:web:ee51d17e761434236fd77d"};
+const config = {"apiKey":"AIzaSyDgXIGO9sjmv_KiEqX-aoz4QglMor7uhyA","authDomain":"noyes-racing.firebaseapp.com","databaseURL":"https://noyes-racing-default-rtdb.firebaseio.com","projectId":"noyes-racing","storageBucket":"noyes-racing.firebasestorage.app","messagingSenderId":"477021695304","appId":"1:477021695304:web:ee51d17e761434236fd77d","measurementId":"G-5NPVYTW8G8"};
 import * as T from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 const $=id=>document.getElementById(id), scene=new T.Scene();scene.background=new T.Color(0xb9e4f7);scene.fog=new T.Fog(0xb9e4f7,65,180);
 const renderer=new T.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));document.body.prepend(renderer.domElement);
@@ -91,3 +91,4 @@ function tick(now){let dt=Math.min(.05,(now-last)/1000);last=now;if(online&&star
 if(online)for(const [k,r] of Object.entries(racers)){let v=remotePlayers[k];if(v)r.g.position.lerp(new T.Vector3(v.x,v.y,-v.z),Math.min(1,dt*12))}
 if(running)update(dt);camera.position.lerp(new T.Vector3(player.x*.7,6+player.y*.45,-player.z+10),.14);camera.lookAt(player.x*.8,1,-player.z-16);renderer.render(scene,camera);requestAnimationFrame(tick)}camera.position.set(0,6,10);requestAnimationFrame(tick);
 </script><script>setTimeout(()=>{if(!document.querySelector('canvas'))document.getElementById('status').textContent='3D 엔진을 불러오지 못했습니다. 인터넷 연결 후 다시 시도하세요.'},8000)</script></body></html>
+
