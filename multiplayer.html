@@ -5,7 +5,7 @@
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import {getAuth,signInAnonymously} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 import {getDatabase,ref,set,update as dbUpdate,onValue,onDisconnect,runTransaction,serverTimestamp,get} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js';
-const config = {apiKey:"YOUR_API_KEY",authDomain:"YOUR_PROJECT.firebaseapp.com",databaseURL:"YOUR_DATABASE_URL",projectId:"YOUR_PROJECT",appId:"YOUR_APP_ID"};
+const config = {"apiKey":"AIzaSyDgXIGO9sjmv_KiEqX-aoz4Qg1Mor7uhyA","authDomain":"noyes-racing.firebaseapp.com","databaseURL":"https://noyes-racing-default-rtdb.firebaseio.com/","projectId":"noyes-racing","appId":"1:477021695304:web:ee51d17e761434236fd77d"};
 import * as T from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 const $=id=>document.getElementById(id), scene=new T.Scene();scene.background=new T.Color(0xb9e4f7);scene.fog=new T.Fog(0xb9e4f7,65,180);
 const renderer=new T.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));document.body.prepend(renderer.domElement);
